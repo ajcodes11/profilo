@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8 bg-gradient-to-br from-blue-50 to-purple-50">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K. Ajay Kumar | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f8fafc;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .skill-badge {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-badge:hover {
+            transform: scale(1.05);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-xl font-bold gradient-text">K. Ajay Kumar</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-gray-900">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-gray-900">About</a>
+                    <a href="#skills" class="nav-link text-gray-700 hover:text-gray-900">Skills</a>
+                    <a href="#projects" class="nav-link text-gray-700 hover:text-gray-900">Projects</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-gray-900">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700 hover:text-gray-900">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-gray-900">Home</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-gray-900">About</a>
+            <a href="#skills" class="block py-2 text-gray-700 hover:text-gray-900">Skills</a>
+            <a href="#projects" class="block py-2 text-gray-700 hover:text-gray-900">Projects</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-gray-900">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+                        Hi, I'm <span class="gradient-text">Ajay Kumar</span>
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl text-gray-600 mb-6">
+                        <span class="typewriter"></span>
+                    </h2>
+                    <p class="text-gray-600 mb-8 max-w-lg">
+                        I create beautiful, functional digital experiences that make people's lives easier and more enjoyable.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="gradient-bg text-white px-6 py-3 rounded-full font-medium hover:shadow-lg transition-all">
+                            Get In Touch
+                        </a>
+                        <a href="#projects" class="border border-gray-300 text-gray-700 px-6 py-3 rounded-full font-medium hover:bg-gray-50 transition-all">
+                            View My Work
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
+                        <div class="relative w-full h-full flex items-center justify-center">
+                            <img src="C:\Users\Laptop care rxl\Desktop\html files\github\aiease_1757131899332.jpg"
+                                 alt="Ajay Kumar" 
+                                 class="w-56 h-56 md:w-72 md:h-72 rounded-full object-cover border-4 border-white shadow-lg floating">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">About <span class="gradient-text">Me</span></h2>
+                <div class="w-20 h-1 gradient-bg mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="relative w-64 h-64">
+                        <div class="absolute -inset-2 bg-gradient-to-r from-blue-400 to-purple-500 rounded-lg blur opacity-75"></div>
+                        <img src="C:\Users\Laptop care rxl\Desktop\html files\github\Screenshot 2025-08-31 211838.png"
+                             alt="Ajay Kumar" 
+                             class="relative w-full h-full rounded-lg object-cover border-4 border-white shadow-lg">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h3 class="text-2xl font-semibold mb-4">Who am I?</h3>
+                    <p class="text-gray-600 mb-6">
+                        I'm K. Ajay Kumar, a passionate creative professional with expertise in web development, design, and digital strategy. With a keen eye for detail and a love for solving complex problems, I bring ideas to life through elegant and efficient solutions.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        My journey in the digital world began 2 years ago, and since then I've had the privilege of working with amazing clients and companies, helping them establish their online presence and achieve their business goals.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-user-graduate text-blue-500 mr-3"></i>
+                            <div>
+                                <p class="font-medium">Education</p>
+                                <p class="text-gray-600 text-sm">Diploma in Computer Science</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-briefcase text-purple-500 mr-3"></i>
+                            <div>
+                                <p class="font-medium">Experience</p>
+                                <p class="text-gray-600 text-sm">2+ Years</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-blue-500 mr-3"></i>
+                            <div>
+                                <p class="font-medium">Location</p>
+                                <p class="text-gray-600 text-sm">Birgunj, NEPAL</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-purple-500 mr-3"></i>
+                            <div>
+                                <p class="font-medium">Email</p>
+                                <p class="text-gray-600 text-sm">ajay@example.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-flex items-center text-blue-500 font-medium">
+                        Download CV <i class="fas fa-download ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Skills -->
+  <section id="skills" class="bg-gray-50 py-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-10 text-center">My Skills</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+       <!-- Technical Skills Links -->
+<section id="skills-links" class="bg-gray-50 py-12">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-2xl font-bold mb-8">Technical Skills</h2>
+
+    <!-- Horizontal Flex Row -->
+    <div class="flex flex-wrap justify-center gap-6">
+      
+      
+          <!-- JAVASCRIPT -->
+      <a href="https://www.google.com/search?q=https://www.w3schools.com/js/" target="_blank"
+         class="px-5 py-2 bg-green-500 text-white rounded-lg shadow hover:bg-orange-600 transition">
+         JAVASCRIPT
+      </a>
+       
+            <!-- PYTHON -->
+      <a href="https://www.google.com/search?q=PYTHON" target="_blank"
+         class="px-5 py-2 bg-yellow-500 text-white rounded-lg shadow hover:bg-orange-600 transition">
+         PYTHON
+      </a>
+
+        <!-- C++ -->
+      <a href="https://www.google.com/search?q=C++" target="_blank"
+         class="px-5 py-2 bg-orange-500 text-white rounded-lg shadow hover:bg-orange-600 transition">
+         C++
+      </a>
+
+      <!-- CSS -->
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"
+         class="px-5 py-2 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600 transition">
+         CSS3
+      </a>
+     
+       <!-- mongoDB -->
+      <a href="https://developer.mozilla.org/en-US/docs/Web/MongoDB" target="_blank"
+         class="px-5 py-2 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600 transition">
+         MongoDB
+      </a>
+
+     
+       <!-- Figma -->
+      <a href="https://developer.mozilla.org/en-US/docs/Web/Figma" target="_blank"
+         class="px-5 py-2 bg-green-600 text-white rounded-lg shadow hover:bg-green-600 transition">
+         Figma
+      </a>
+
+      <!-- React -->
+      <a href="https://react.dev/" target="_blank"
+         class="px-5 py-2 bg-cyan-500 text-white rounded-lg shadow hover:bg-cyan-600 transition">
+         React
+      </a>
+       
+       <!-- C language -->
+      <a href="https://www.google.com/search?q= C language" target="_blank"
+         class="px-5 py-2 bg-pink-500 text-white rounded-lg shadow hover:bg-red-600 transition">
+         C language
+      </a>
+      <!-- Node.js -->
+      <a href="https://nodejs.org/" target="_blank"
+         class="px-5 py-2 bg-green-600 text-white rounded-lg shadow hover:bg-green-700 transition">
+         Node.js
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://www.google.com/search?q=github" target="_blank"
+         class="px-5 py-2 bg-gray-800 text-white rounded-lg shadow hover:bg-black transition">
+         GitHub
+      </a>
+
+    </div>
+  </div>
+</section>
+            <div>
+                <h3 class="text-xl font-semibold mb-6 text-center">Professional Skills</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">Problem Solving</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="gradient-bg h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">Communication</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="gradient-bg h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">Teamwork</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="gradient-bg h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">Creativity</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="gradient-bg h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">My <span class="gradient-text">Projects</span></h2>
+                <div class="w-20 h-1 gradient-bg mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+             
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm border border-gray-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                             alt="E-commerce Platform" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="bg-blue-500 text-white text-xs px-2 py-1 rounded">Web Development</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-600 mb-4">A full-featured online store with product management, cart functionality, and secure payment processing.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">React</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Node.js</span>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded">MongoDB</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <a href="#" class="text-blue-500 hover:text-blue-700 font-medium text-sm flex items-center">
+                                View Project <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                            <a href="#" class="text-gray-500 hover:text-gray-700">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm border border-gray-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" 
+                             alt="Task Management App" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="bg-purple-500 text-white text-xs px-2 py-1 rounded">Productivity</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Task Management App</h3>
+                        <p class="text-gray-600 mb-4">A collaborative task management solution with real-time updates, team features, and progress tracking.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">Vue.js</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Firebase</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">Tailwind CSS</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <a href="https://www.google.com/search?q=https://www.linkedin.com/in/ajay-kumar-373638361/" class="text-blue-500 hover:text-blue-700 font-medium text-sm flex items-center">
+                                View Project <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                            <a href="https://www.google.com/search?q=https://github.com/ajcodes11" class="text-gray-500 hover:text-gray-700">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-sm border border-gray-100">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Health & Fitness Tracker" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="bg-green-500 text-white text-xs px-2 py-1 rounded">Health Tech</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Health & Fitness Tracker</h3>
+                        <p class="text-gray-600 mb-4">A comprehensive health monitoring app with workout plans, nutrition tracking, and progress analytics.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">React Native</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">GraphQL</span>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded">AWS</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <a href="#" class="text-blue-500 hover:text-blue-700 font-medium text-sm flex items-center">
+                                View Project <i class="fas fa-external-link-alt ml-1"></i>
+                            </a>
+                            <a href="#" class="text-gray-500 hover:text-gray-700">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Get In <span class="gradient-text">Touch</span></h2>
+                <div class="w-20 h-1 gradient-bg mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start bg-white p-4 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex-shrink-0 bg-gradient-to-br from-blue-500 to-blue-600 p-3 rounded-full text-white mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-900">Location</h4>
+                                <p class="text-gray-600">Birgunj, Nepal</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-4 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex-shrink-0 bg-gradient-to-br from-purple-500 to-purple-600 p-3 rounded-full text-white mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-900">Email</h4>
+                                <p class="text-gray-600">ajay@example.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-white p-4 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex-shrink-0 bg-gradient-to-br from-green-500 to-green-600 p-3 rounded-full text-white mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-900">Phone</h4>
+                                <p class="text-gray-600">+977 9828203733</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="font-medium text-gray-900 mb-4">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-600 to-blue-700 flex items-center justify-center text-white hover:shadow-lg transition-all">
+                                <i class="fab fa-linkedin-in text-lg"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-gradient-to-br from-sky-500 to-sky-600 flex items-center justify-center text-white hover:shadow-lg transition-all">
+                                <i class="fab fa-twitter text-lg"></i>
+                            </a>
+                            <a href="https://www.google.com/search?q=https://www.instagram.com/k.ajaykumar_7/" class="w-12 h-12 rounded-full bg-gradient-to-br from-pink-500 to-pink-600 flex items-center justify-center text-white hover:shadow-lg transition-all">
+                                <i class="fab fa-instagram text-lg"></i>
+                            </a>
+                            <a href="https://www.google.com/search?q=" class="w-12 h-12 rounded-full bg-gradient-to-br from-gray-700 to-gray-800 flex items-center justify-center text-white hover:shadow-lg transition-all">
+                                <i class="fab fa-github text-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <form class="space-y-6 bg-white p-8 rounded-xl shadow-lg">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all hover:border-gray-300">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Your Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all hover:border-gray-300">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all hover:border-gray-300">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all hover:border-gray-300"></textarea>
+                        </div>
+                        <button type="submit" class="gradient-bg text-white px-6 py-3 rounded-lg font-medium hover:shadow-lg transition-all w-full hover:opacity-90">
+                            <span class="relative z-10">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <a href="#" class="text-xl font-bold text-white">K. Ajay Kumar</a>
+                    <p class="text-gray-400 mt-1">Creating digital experiences that matter.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#home" class="text-gray-400 hover:text-white">Home</a>
+                    <a href="#about" class="text-gray-400 hover:text-white">About</a>
+                    <a href="#skills" class="text-gray-400 hover:text-white">Skills</a>
+                    <a href="#projects" class="text-gray-400 hover:text-white">Projects</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white">Contact</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+                <p>&copy; 2023 K. Ajay Kumar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="fixed bottom-6 right-6 w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white shadow-lg hover:bg-blue-600 transition-colors">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Typewriter effect
+        const typewriter = document.querySelector('.typewriter');
+        const professions = ['Web Developer', 'UI/UX Designer', 'Full Stack Developer', 'Digital Creator'];
+        let i = 0;
+        let j = 0;
+        let currentProfession = '';
+        let isDeleting = false;
+
+        function type() {
+            currentProfession = professions[i];
+            
+            if (isDeleting) {
+                typewriter.textContent = currentProfession.substring(0, j-1);
+                j--;
+                
+                if (j === 0) {
+                    isDeleting = false;
+                    i++;
+                    if (i === professions.length) {
+                        i = 0;
+                    }
+                }
+            } else {
+                typewriter.textContent = currentProfession.substring(0, j+1);
+                j++;
+                
+                if (j === currentProfession.length) {
+                    isDeleting = true;
+                    setTimeout(type, 1000);
+                    return;
+                }
+            }
+            
+            setTimeout(type, 100);
+        }
+
+        type();
+    </script>
+</body>
+</html>
